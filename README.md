@@ -15,7 +15,7 @@ The work emphasizes **reproducible methodology, demonstrated impact, accurate re
 | **03 — Linux Privilege Escalation** | AlmaLinux 10.3 · Bash · Cronie | A provisioned unprivileged account modified a group-writable, root-executed script. A root-owned proof confirmed UID 0 execution; targeted remediation and retesting passed. | [Case study](projects/03-linux-privilege-escalation/README.md) · [PDF report](projects/03-linux-privilege-escalation/Project3_Linux_Privilege_Escalation.pdf) |
 | **04 — Attack-Chain Simulation & Detection Analysis** | AlmaLinux 10.3 · Apache · SSH · cron · auditd | Exposed synthetic credentials led to SSH access and controlled root-context execution. Apache, SSH, audit, and cron records supported retrospective correlation; the tested attack pathways were remediated. | [Case study](projects/04-attack-chain-detection/README.md) · [PDF report](projects/04-attack-chain-detection/Project4_Attack_Chain_Detection.pdf) |
 
-All four assessments are documented as completed laboratory exercises. **Project 2 did not include application patching or a post-fix retest**; its report supplies remediation recommendations instead. The unsuccessful IDOR attempt is retained as a negative result rather than characterized as a confirmed vulnerability or proof of universal protection.
+All four assessments are documented as completed laboratory exercises.
 
 ## Featured case studies
 
